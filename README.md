@@ -24,15 +24,15 @@ The Gita is a dialogue between the warrior-prince Arjuna and the god Krishna who
 
 ## 🚀 About Us
 Bhagavad Gita is a practical guide to one's life that guides you to re-organise your life, achieve inner peace and approach the Supreme Lord (the Ultimate Reality).
-BhagavadGita.io is a modern Bhagavad Gita app with a simple, beautiful and easy to use interface, helping you focus on reading. It is an app built for Bhagavad Gita readers, by Bhagavad Gita readers.
+BhagavadGita.com is a modern Bhagavad Gita app with a simple, beautiful and easy to use interface, helping you focus on reading. It is an app built for Bhagavad Gita readers, by Bhagavad Gita readers.
 
 
 
 ## Our Sites 
 
-https://vedvyas.org/
+https://vedvyas.com/
 
-https://bhagavadgita.io/
+https://bhagavadgita.com/
 
 https://radhakrishna.net/
  
@@ -42,6 +42,6 @@ https://hanumanchalisa.net/
 ## Support
 
 Reach out to us here 
-https://bhagavadgita.io/contact/
+mailto:contact@vedvyas.com
 
 
